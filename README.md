@@ -262,8 +262,8 @@ Contributions are welcome!
 **Your Name**
 Final Year B.E. / B.Tech, *AI&DS*, *BNCOE, Pusad*
 
-- GitHub: [@your-username](https://github.com/AachalVyawahare)
-- LinkedIn: [your-profile](https://www.linkedin.com/in/aachal-vyawahare-70a491284/)
+- GitHub: [@AachalVyawahare](https://github.com/AachalVyawahare)
+- LinkedIn: [AachalVyawahare](https://www.linkedin.com/in/aachal-vyawahare-70a491284/)
 - Email: aachalvyawahare13@gmail.com
 
 
