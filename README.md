@@ -129,8 +129,7 @@ ai-trip-planner/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/<your-username>/ai-trip-planner.git
-cd ai-trip-planner
+git clone https://github.com/AachalVyawahare/AI-Powered Multi-Agent Trip Planning System.git
 ```
 
 **2. Create and activate a virtual environment** *(recommended)*
