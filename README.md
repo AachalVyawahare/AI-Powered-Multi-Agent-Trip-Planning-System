@@ -4,26 +4,6 @@ An intelligent **multi-agent AI system** that generates complete, personalized t
 
 > Final Year Project | Agentic AI | Python (Flask) + Mistral AI + MongoDB
 
----
-
-## 📌 Table of Contents
-
-- [Overview](#-overview)
-- [Features](#-features)
-- [System Architecture](#-system-architecture)
-- [Agents](#-agents)
-- [Tech Stack](#-tech-stack)
-- [Project Structure](#-project-structure)
-- [Installation & Setup](#-installation--setup)
-- [Environment Variables](#-environment-variables)
-- [Usage](#-usage)
-- [Screenshots](#-screenshots)
-- [Future Scope](#-future-scope)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Author](#-author)
-
----
 
 ## 📖 Overview
 
@@ -31,7 +11,6 @@ Planning a trip usually means juggling many tabs: destinations, hotel prices, we
 
 The user simply enters their preferences (source, destination or interests, dates, budget, number of travelers), and the system returns a complete plan that can be **downloaded as a PDF** or **sent directly to their email**.
 
----
 
 ## 🚀 Features
 
@@ -46,7 +25,6 @@ The user simply enters their preferences (source, destination or interests, date
 - 🔐 **User Authentication**: secure signup / login with saved trip history
 - 🎨 **Responsive UI**: clean frontend built with HTML, CSS, and JavaScript
 
----
 
 ## 🏗️ System Architecture
 
@@ -82,7 +60,6 @@ flowchart TD
 4. The orchestrator merges all outputs into one coherent trip plan.
 5. The plan is stored in MongoDB and can be exported as PDF or emailed to the user.
 
----
 
 ## 🤝 Agents
 
@@ -95,7 +72,6 @@ flowchart TD
 | 🏨 **Hotel Agent** | Recommends accommodations that fit the budget and preferences |
 | 🗓️ **Itinerary Agent** | Builds a detailed day-wise schedule using the outputs of other agents |
 
----
 
 ## 🛠️ Tech Stack
 
@@ -105,15 +81,12 @@ flowchart TD
 | **LLM** | Mistral AI |
 | **Database** | MongoDB |
 | **Frontend** | HTML, CSS, JavaScript |
-| **PDF Generation** | ReportLab / FPDF *(update to what you used)* |
-| **Email** | SMTP (smtplib / Flask-Mail) *(update to what you used)* |
-| **Authentication** | Flask sessions / JWT with hashed passwords *(update to what you used)* |
+| **PDF Generation** | ReportLab |
+| **Email** | SMTP (smtplib / Flask-Mail) |
+| **Authentication** | Flask sessions / JWT with hashed passwords |
 
----
 
 ## 📂 Project Structure
-
-> Adjust this to match your actual folder layout.
 
 ```
 ai-trip-planner/
@@ -141,7 +114,6 @@ ai-trip-planner/
 └── README.md
 ```
 
----
 
 ## ⚙️ Installation & Setup
 
@@ -222,7 +194,7 @@ WEATHER_API_KEY=your_weather_api_key
 
 > ⚠️ **Never commit your `.env` file.** Add it to `.gitignore`.
 
----
+
 
 ## 💡 Usage
 
@@ -239,7 +211,6 @@ WEATHER_API_KEY=your_weather_api_key
 Destination : Goa
 Duration    : 4 days
 Budget      : ₹25,000
-Travelers   : 2
 Interests   : Beaches, nightlife, local food
 ```
 
@@ -251,21 +222,17 @@ Interests   : Beaches, nightlife, local food
 - 🏨 Suggested hotels within budget
 - 🗓️ Day 1 → Day 4 detailed itinerary
 
----
 
 ## 📸 Screenshots
 
-> Add screenshots of your project here.
-
-| Login Page | Trip Input Form |
 |:---:|:---:|
-| ![Login](screenshots/login.png) | ![Form](screenshots/form.png) |
+| ![Login] |  
+<img width="959" height="440" alt="Screenshot 2026-11-29 100003" src="https://github.com/user-attachments/assets/10c78da7-f103-43b6-b4f3-47ebb79138bf" /> 
 
-| Generated Plan | PDF Output |
-|:---:|:---:|
-| ![Plan](screenshots/plan.png) | ![PDF](screenshots/pdf.png) |
+| ![Trip Input Form] |
+<img width="959" height="442" alt="Screenshot 2026-11-29 100512" src="https://github.com/user-attachments/assets/9d4e5b23-d537-41d2-90d5-65db06c5631b" />
 
----
+
 
 ## 🔮 Future Scope
 
@@ -277,7 +244,6 @@ Interests   : Beaches, nightlife, local food
 - 👥 Collaborative trip planning with shared plans
 - 🧳 Personalized recommendations based on past trips
 
----
 
 ## 🤲 Contributing
 
@@ -289,23 +255,17 @@ Contributions are welcome!
 4. Push to the branch: `git push origin feature/your-feature`
 5. Open a Pull Request
 
----
 
-## 📜 License
 
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
-
----
 
 ## 👨‍💻 Author
 
 **Your Name**
-Final Year B.E. / B.Tech, *Your Department*, *Your College Name*
+Final Year B.E. / B.Tech, *AI&DS*, *BNCOE, Pusad*
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
-- Email: your_email@example.com
+- GitHub: [@your-username](https://github.com/AachalVyawahare)
+- LinkedIn: [your-profile](https://www.linkedin.com/in/aachal-vyawahare-70a491284/)
+- Email: aachalvyawahare13@gmail.com
 
----
 
 ⭐ If you found this project useful, please consider giving it a star!
